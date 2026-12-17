@@ -1,0 +1,9 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "local.trophy-styles",
+  "common_name": "Console Achievements",
+  "description": "PS5, PS4, PS3 and Xbox styles for Steam achievement notifications.",
+  "author": "IlluminaeX & Claude Code",
+  "version": "1.0.0",
+  "backendType": "lua"
+}
