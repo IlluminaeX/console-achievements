@@ -4,6 +4,6 @@
   "common_name": "Console Achievements",
   "description": "PS5, PS4, PS3 and Xbox styles for Steam achievement notifications.",
   "author": "IlluminaeX & Claude Code",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "backendType": "lua"
 }
